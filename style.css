@@ -1,0 +1,322 @@
+/* Configurações Gerais - Tema Homem-Aranha */
+body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    color: #e8e8e8;
+    background: linear-gradient(160deg, #0a0a12 0%, #1a0a14 35%, #0d1520 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+    position: relative;
+    transition: background 0.4s ease, color 0.3s ease;
+}
+
+/* Modo Noturno mais escuro */
+body.modo-escuro {
+    background: #050508 !important;
+    color: #f5f5f5;
+}
+
+body.modo-escuro .post-blog,
+body.modo-escuro .widget-blog,
+body.modo-escuro .cabecalho-blog {
+    background-color: #0c0c12;
+    border-color: #222;
+    box-shadow: 0 0 20px rgba(220, 20, 60, 0.15);
+}
+
+/* Teia e Aranha */
+.teia-topo {
+    position: fixed;
+    top: 55px;
+    left: 0;
+    width: 100px;
+    height: 100px;
+    border-right: 1px dashed rgba(220, 20, 60, 0.4);
+    border-bottom: 1px dashed rgba(220, 20, 60, 0.4);
+    pointer-events: none;
+    z-index: 999;
+}
+
+.aranha-balancando {
+    position: fixed;
+    top: 55px;
+    left: 45px;
+    font-size: 26px;
+    z-index: 999;
+    animation: balancoAranha 3.5s ease-in-out infinite alternate;
+    transform-origin: top center;
+}
+
+@keyframes balancoAranha {
+    0% { transform: translateY(0) rotate(-8deg); }
+    100% { transform: translateY(32px) rotate(8deg); }
+}
+
+/* Barra de Acessibilidade */
+.menu-acessibilidade {
+    background-color: #12080c;
+    padding: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 2px solid #dc143c;
+}
+
+.emoji-acessibilidade {
+    font-size: 1.6rem;
+}
+
+.menu-acessibilidade button {
+    padding: 8px 14px;
+    cursor: pointer;
+    border: 1px solid #dc143c;
+    border-radius: 6px;
+    background-color: #1a0a10;
+    color: #ffdce3;
+    font-weight: bold;
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+}
+
+.menu-acessibilidade button:hover {
+    background-color: #dc143c;
+    color: #fff;
+    box-shadow: 0 0 14px rgba(220, 20, 60, 0.6);
+}
+
+/* Container */
+.container-principal {
+    max-width: 1100px;
+    width: 92%;
+    margin: 30px auto;
+}
+
+/* Cabeçalho */
+.cabecalho-blog {
+    background-color: rgba(15, 8, 12, 0.92);
+    padding: 28px;
+    border-radius: 10px;
+    border: 1px solid #8b0000;
+    margin-bottom: 28px;
+    backdrop-filter: blur(6px);
+}
+
+.topo-layout {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #dc143c;
+    padding-bottom: 12px;
+    margin-bottom: 18px;
+}
+
+.logo-texto {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #dc143c;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-shadow: 0 0 10px rgba(220, 20, 60, 0.5);
+}
+
+.meta-blog {
+    font-size: 0.82rem;
+    color: #a0b0c0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.titulo-blog {
+    text-align: center;
+    font-size: 2.3rem;
+    color: #fff;
+    text-shadow: 0 0 16px rgba(220, 20, 60, 0.5);
+    margin: 8px 0;
+}
+
+.titulo-blog span { display: block; }
+.titulo-blog .parte-dois {
+    font-size: 1.3rem;
+    color: #4a90d9;
+    margin-top: 6px;
+}
+
+.subtitulo {
+    text-align: center;
+    font-style: italic;
+    color: #b0b8c0;
+    margin-top: 14px;
+}
+
+/* Grid */
+.layout-blog {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 24px;
+}
+
+@media (max-width: 820px) {
+    .layout-blog { grid-template-columns: 1fr; }
+}
+
+/* Post */
+.post-blog {
+    background-color: rgba(12, 10, 16, 0.95);
+    padding: 32px;
+    border-radius: 10px;
+    border: 1px solid #2a2030;
+    box-shadow: 0 6px 22px rgba(0,0,0,0.5);
+}
+
+.header-post h2 {
+    color: #dc143c;
+    font-size: 1.85rem;
+    margin-top: 0;
+}
+
+.autor {
+    color: #888;
+    font-size: 0.9rem;
+    margin-bottom: 22px;
+}
+
+/* Imagens */
+.container-imagem-post {
+    background-color: #0e0c14;
+    border: 1px solid #2a2535;
+    padding: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.imagem-post {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 4px;
+    object-fit: cover;
+}
+
+.imagem-lateral {
+    float: right;
+    width: 38%;
+    margin-left: 18px;
+}
+
+.imagem-lateral .imagem-post {
+    height: 180px;
+    width: 100%;
+    object-fit: cover;
+}
+
+@media (max-width: 600px) {
+    .imagem-lateral {
+        float: none;
+        width: 100%;
+        margin-left: 0;
+    }
+    .imagem-lateral .imagem-post {
+        height: auto;
+    }
+}
+
+.legenda-imagem {
+    display: block;
+    font-size: 0.8rem;
+    color: #777;
+    margin-top: 6px;
+    font-style: italic;
+}
+
+.imagem-galeria {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 4px;
+    display: block;
+}
+
+/* Galeria */
+.galeria-post {
+    margin-top: 36px;
+    border-top: 1px solid #2a2535;
+    padding-top: 20px;
+}
+
+.galeria-post h3 {
+    color: #4a90d9;
+}
+
+.grid-galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 14px;
+    margin-top: 14px;
+}
+
+.item-galeria {
+    background-color: #0e0c14;
+    border: 1px solid #2a2035;
+    padding: 8px;
+    text-align: center;
+    border-radius: 6px;
+}
+
+/* Sidebar */
+.widget-blog {
+    background-color: rgba(14, 10, 16, 0.92);
+    padding: 18px;
+    border-radius: 10px;
+    border: 1px solid #8b0000;
+    margin-bottom: 18px;
+}
+
+.widget-blog h3 {
+    color: #dc143c;
+    font-size: 1.15rem;
+    margin-top: 0;
+    border-bottom: 1px solid #4a2030;
+    padding-bottom: 6px;
+}
+
+.widget-blog ul {
+    padding-left: 18px;
+    margin: 10px 0 0;
+}
+
+.widget-blog a {
+    color: #4a90d9;
+    text-decoration: none;
+}
+
+.widget-blog a:hover {
+    text-decoration: underline;
+    color: #dc143c;
+}
+
+/* Transições e Rodapé */
+#textoConteudo,
+#textoConteudo p,
+#textoConteudo h2,
+#textoConteudo h3 {
+    transition: font-size 0.2s ease;
+}
+
+.rodape {
+    text-align: center;
+    padding: 28px;
+    color: #666;
+    margin-top: 28px;
+    border-top: 1px solid #2a2030;
+    font-size: 0.9rem;
+}
